@@ -18,9 +18,9 @@ We are aiming to make a event-registering app. See the [Kanban board](https://gi
 * [Meeting 1](https://github.com/The-Quacks/quacks-app/wiki/Meeting-Minutes:-October-9,-2024)
 
 # Project Milestones
-* [Storyboard - diagram app layout]()
-* [Product Backlog - list all user stories]()
-* [Kanban Board - tracks user stores in progress]()
-* [CRC Cards - for user stories](https://github.com/The-Quacks/quacks-app/wiki/CRC-cards)
+* [Storyboard - diagram app layout](https://github.com/The-Quacks/quacks-app/wiki/Part-2:-Storyboard)
+* [Product Backlog - list all user stories](https://github.com/The-Quacks/quacks-app/wiki/Part-2:-Product-Backlog)
+* [Kanban Board - tracks user stores in progress](https://github.com/orgs/The-Quacks/projects/2)
+* [CRC Cards - for user stories](https://github.com/The-Quacks/quacks-app/wiki/Part-2:-CRC-cards)
 
 
