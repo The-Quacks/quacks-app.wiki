@@ -1,6 +1,6 @@
 # ENTRANT STORYBOARD
 ## STORYBOARD: Joining a Waitlist View
-![entrant- waitlist](https://github.com/user-attachments/assets/852d2bbc-8150-47bd-bef3-f470a5d69973)
+![entrant joining a waitlist](https://github.com/user-attachments/assets/c42b7c1a-0435-42de-80c0-acee3daffa9d)
 
 ## Navigating the Home Page
 ![Entrant: home page](https://github.com/user-attachments/assets/8ca242ab-9299-4e7c-bf1d-d8c6a62cacc6)
