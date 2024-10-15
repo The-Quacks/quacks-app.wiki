@@ -1,7 +1,7 @@
 # Attendence
 Members Attending: 
 
-[x] Diyaa Yadav
+- [x] Diyaa Yadav
 [x] Nicholas Weiss
 [x] Aiden Peacock
 [x] Josie Paananen
