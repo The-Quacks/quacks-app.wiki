@@ -16,6 +16,7 @@ We are aiming to make a event-registering app. See the [Kanban board](https://gi
 
 # Meetings
 * [Meeting 1](https://github.com/The-Quacks/quacks-app/wiki/Meeting-Minutes:-October-9,-2024)
+* [Meeting 2](https://github.com/The-Quacks/quacks-app/wiki/Meeting-Minutes:-October-17,-2024)
 
 # Project Milestones
 * [Storyboard - diagram app layout](https://github.com/The-Quacks/quacks-app/wiki/Part-2:-Storyboard)
