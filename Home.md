@@ -5,13 +5,13 @@ Welcome to the quacks-app wiki!
 We are aiming to make a event-registering app. See the [Kanban board](https://github.com/orgs/The-Quacks/projects/2) for features in progress!
 
 # Members
-| CCID  | Github Username |
+| CCID  | Github Username(s) |
 | ------------- | ------------- |
 | msrnic | msrnic |
 | jpaanane | jpaanane |
 | nsweiss | nicholasweiss  |
 | arpeacoc | AidenPeacock |
-| kleslie1 | UofAKaidenLeslie |
+| kleslie1 | UofAKaidenLeslie, KDLeslie |
 | diyaa | Deiyaah  |
 
 # Meetings
