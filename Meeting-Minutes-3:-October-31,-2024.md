@@ -15,7 +15,7 @@
 
 # Planned Work
 * You can see the assigned work for each team member here, on the sprint planning page.
-[Scrum Sprint Planning] (https://github.com/The-Quacks/quacks-app/wiki/Part-3:-Scrum-Sprint-Planning-Meetings-and-Reviews)
+* [Scrum Sprint Planning](https://github.com/The-Quacks/quacks-app/wiki/Part-3:-Scrum-Sprint-Planning-Meetings-and-Reviews)
 
 
 # Takeaways
