@@ -17,10 +17,10 @@
 
 # ORGANIZER STORYBOARD
 ## ORGANIZER STORYBOARD : Creating a Facility
-![organizer: creating a facility](https://github.com/user-attachments/assets/63b4c0ad-1ebc-42a6-9906-815d50e00074)
+![organizer: creating a facility](https://github.com/user-attachments/assets/b04b635b-4706-4a7f-8023-ebea5fc76183)
 
 ## ORGANIZER STORYBOARD : Navigating the Home Page
-![organizer: navigating the home page](https://github.com/user-attachments/assets/466e9acf-46aa-4d97-9f5d-10bda759f2c7)
+![organizer: navigating home page](https://github.com/user-attachments/assets/5a240701-6516-4e79-ab17-d61245587151)
 
 ## ORGANIZER STORYBOARD : Navigating the OrgViewEventActivity
-![navigating ORgViewEventActivtiy](https://github.com/user-attachments/assets/b05ac16d-2d07-4773-9534-bbaafc94bf11)
+![organizer: navigating event view](https://github.com/user-attachments/assets/01f62702-493a-4c5e-a84c-de7d13116ca1)
