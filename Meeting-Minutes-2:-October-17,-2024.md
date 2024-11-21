@@ -1,4 +1,4 @@
-# Attendence
+# Attendance
 Members Attending: 
 
 - [x] Diyaa Yadav
