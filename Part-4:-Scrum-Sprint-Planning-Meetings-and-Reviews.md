@@ -21,7 +21,7 @@
 ### Current system state
 * 
 
-# Sprint 1: November 20-24
+# Sprint 2: November 20-24
 ## Planning Meeting
 ### User Stories Planned and Assigned
 * Aiden will finish admin functionality - US 03.07.01, US 03.06.01, US 03.05.01, US 03.03.02, US 03.03.01, US 03.02.01, US 02.06.01
