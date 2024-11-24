@@ -19,7 +19,7 @@
 * Aiden is working with facilities and browsing profiles, as well as cleaning up the database.
 * Josie is finishing the applicant list functionality.
 * Marko is doing more work on notifications, which will eventually need integration with other parts of the app.
-* Kaiden finished showing the QR code after event creation, and will work on optionally limiting number of entrants, (related to Josie's work).
+* Kaiden finished showing the QR code after event creation, and will work on optionally limiting number of entrants (related to Josie's work).
 
 
 # Takeaways
