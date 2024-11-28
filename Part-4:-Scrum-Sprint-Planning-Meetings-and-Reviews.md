@@ -1,27 +1,4 @@
-# Sprint 1: November 7-20
-## Planning Meeting
-### User Stories Planned and Assigned
-* User stories were broken down into three parts - User, Organizer and Admin
-* Aiden was tasked with setting up the Admin UI
-* Nic, Marco, Kaiden and Diyaa were tasked with setting up the User UI
-* Josie was tasked with setting up the Organizer UI
-* Kaiden and Diyaa were tasked with setting up the Database
-## Sprint Retrospective
-### What went well?
-* 
-### What could be improved? 
-* 
-## Sprint Review
-### Work completed
-* 
-
-### Work not completed
-* 
-
-### Current system state
-* 
-
-# Sprint 2: November 20-24
+# Sprint 3: November 18-25
 ## Planning Meeting
 ### User Stories Planned and Assigned
 * Aiden will finish admin functionality - US 03.07.01, US 03.06.01, US 03.05.01, US 03.03.02, US 03.03.01, US 03.02.01, US 02.06.01
@@ -30,19 +7,30 @@
 * Josie will work on missing organizer functionality - US 02.07.02, US 02.07.01, US 02.06.03, US 02.06.02, US 02.05.02, US 02.05.01
 * Diyaa will work on uploading and editing event posters - US 02.06.04, US 02.04.02, US 02.04.01, US 02.02.01
 * Kaiden will work on displaying event QR code and limiting applicants to an event - US 02.03.01, US 01.03.03, US 02.01.01
+
+
 ## Sprint Retrospective
-### 
-* 
+### What went well?
+* Merging functionality as it is completed has allowed conflicts to be resolved as they come and rather quickly compared to all at once
+* Working on branches based off a functional application has led to less conflicts and less inconsistencies between branches compared to having segregated branches with varying functionality
+
 ### What could be improved? 
-* 
+* High risk user stories could be prioritized
+* Team member updates on progress outside of meetings could be slightly improved
+
 ## Sprint Review
 ### Work completed
 * The following user stories were completed - US 02.01.01, US 01.03.03, US 01.02.02, US 02.02.03
-* 
+* All UI for currently functional components was completed
+* App is in a functional state and can transition between use cases with minor hiccups
+* Most functionality work is complete and on the main branch
 
 ### Work not completed
-* 
+* adding javadocs
+* adding espresso tests
+* updating UML
+* Notification functionality is still being merged in
 
 ### Current system state
-* 
-
+* main branch: Has most functionality required of the app 
+* other branches include new functionality that is being worked on and in the process of being integrated
