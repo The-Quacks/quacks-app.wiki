@@ -72,7 +72,7 @@
 
 ### What could be improved? 
 * High risk user stories could be prioritized
-*Team member updates on progress outside of meetings could be slightly improved
+* Team member updates on progress outside of meetings could be slightly improved
 
 ## Sprint Review
 ### Work completed
