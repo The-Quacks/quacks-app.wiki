@@ -13,13 +13,14 @@
 
 # ORGANIZER STORYBOARD
 ## ORGANIZER STORYBOARD : Creating a Facility
-![organizer: creating a facility](https://github.com/user-attachments/assets/b04b635b-4706-4a7f-8023-ebea5fc76183)
+![Creating a Facility](https://github.com/user-attachments/assets/56109695-27e9-4be5-952d-2248068a07be)
 
 ## ORGANIZER STORYBOARD : Navigating the Home Page
-![organizer: navigating home page](https://github.com/user-attachments/assets/5a240701-6516-4e79-ab17-d61245587151)
+![Navigating the Home Page](https://github.com/user-attachments/assets/b65ed61b-98c5-4762-b99b-606412e431ae)
+
 
 ## ORGANIZER STORYBOARD : Navigating the OrgViewEventActivity
-![organizer: navigating event view](https://github.com/user-attachments/assets/01f62702-493a-4c5e-a84c-de7d13116ca1)
+![Navigating the OrgViewEventActivity](https://github.com/user-attachments/assets/81be4ede-9f3c-422a-a0cf-5f4f18c013dc)
 
 # ADMINISTRATOR STORYBOARD
 ## ADMINISTRATOR STORYBOARD : Home Page Navigation
