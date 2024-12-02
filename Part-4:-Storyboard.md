@@ -22,11 +22,9 @@
 ![organizer: navigating event view](https://github.com/user-attachments/assets/01f62702-493a-4c5e-a84c-de7d13116ca1)
 
 # ADMINISTRATOR STORYBOARD
-## ADMINISTRATOR STORYBOARD : Bottom App Bar Navigation
-![admin bottom app bar navigation](https://github.com/user-attachments/assets/c409a4b1-e376-42d0-a22f-5914ddf23e5a)
-
 ## ADMINISTRATOR STORYBOARD : Home Page Navigation
-![admin home page](https://github.com/user-attachments/assets/6771ca6a-c308-4fc9-aab6-66fe3016082e)
+![Home Page Navigation](https://github.com/user-attachments/assets/141d081a-2236-49d2-904b-cc419da32c4a)
 
 ## ADMINISTRATOR STORYBOARD : Search Page View
-![admin - search page](https://github.com/user-attachments/assets/1818f61c-812a-4c1a-bcea-2fa7c7de541f)
+![Search Page View](https://github.com/user-attachments/assets/8c3f5e7f-2c03-450a-bb56-ff77ceb3ca65)
+
